@@ -1,6 +1,6 @@
 <h1><img alt="a yellow smiley face with one arm raised" title="blob wave hangouts blob" loading="lazy" src="https://emojis.slackmojis.com/emojis/images/1643514476/4594/blob-wave.gif?1643514476" width="40"> Hey! Welcome to my Profile</h1>
 
-<p>Welcome!</br>I'm Jace, a Software Engineer, currently living in <b>Phoenix, AZ</b></p>
+<p>Welcome!</br>I'm Jace, a Senior Software Engineer, currently living in <b>Denham Springs, LA</b></p>
 
 <h3>Things I code with</h3>
 <p>
